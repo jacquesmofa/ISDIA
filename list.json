@@ -1,0 +1,122 @@
+[
+ {
+  "url": "https://readdy.ai/api/search-image?query=Modern%20corporate%20office%20with%20diverse%20professionals%20including%20wheelchair%20users%20collaborating%20in%20a%20bright%20open%20space%20with%20glass%20walls%20and%20warm%20lighting%2C%20professional%20atmosphere%2C%20clean%20minimalist%20aesthetic%2C%20inclusive%20workplace%20environment&width=800&height=600&seq=track-corporate-01&orientation=landscape",
+  "out": "/media/photos/modern-corporate-office-with-diverse-cdf5.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Person%20using%20assistive%20technology%20on%20a%20laptop%20with%20braille%20display%20and%20screen%20reader%20software%20in%20a%20modern%20tech%20workspace%2C%20warm%20golden%20ambient%20lighting%2C%20professional%20setting%2C%20clean%20composition&width=800&height=600&seq=track-tech-02&orientation=landscape",
+  "out": "/media/photos/person-using-assistive-technology-on-9bf7.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=International%20conference%20panel%20with%20diverse%20speakers%20discussing%20policy%20documents%20in%20a%20formal%20setting%20with%20flags%20and%20projection%20screens%2C%20warm%20professional%20lighting%2C%20diplomatic%20atmosphere&width=800&height=600&seq=track-policy-03&orientation=landscape",
+  "out": "/media/photos/international-conference-panel-with-diverse-f7cc.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Professional%20African%20woman%20in%20her%20fifties%20wearing%20a%20dark%20blazer%20with%20warm%20confident%20expression%2C%20headshot%20portrait%20against%20a%20soft%20gradient%20background%20with%20golden%20tones%2C%20editorial%20quality%2C%20professional%20lighting&width=500&height=600&seq=speaker-amina-01&orientation=portrait",
+  "out": "/media/photos/professional-african-woman-in-her-8b4d.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Professional%20man%20in%20his%20forties%20with%20glasses%20wearing%20a%20navy%20suit%2C%20confident%20headshot%20portrait%20against%20a%20warm%20gradient%20background%2C%20editorial%20photography%20style%2C%20soft%20golden%20lighting&width=500&height=600&seq=speaker-james-02&orientation=portrait",
+  "out": "/media/photos/professional-man-in-his-forties-c41f.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Professional%20Latina%20woman%20in%20her%20forties%20wearing%20a%20cream%20blazer%2C%20warm%20headshot%20portrait%20against%20a%20soft%20gradient%20background%20with%20golden%20accents%2C%20editorial%20quality%2C%20professional%20lighting&width=500&height=600&seq=speaker-maria-03&orientation=portrait",
+  "out": "/media/photos/professional-latina-woman-in-her-793b.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Diverse%20team%20of%20professionals%20including%20persons%20with%20disabilities%20collaborating%20in%20a%20modern%20accessible%20office%20with%20warm%20natural%20light%2C%20inclusive%20workspace%20design%2C%20professional%20yet%20warm%20atmosphere%2C%20clean%20aesthetic&width=800&height=600&seq=cohost-ldis-01&orientation=landscape",
+  "out": "/media/photos/diverse-team-of-professionals-including-9eae.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Professional%20consultancy%20team%20in%20a%20bright%20modern%20meeting%20room%20reviewing%20accessibility%20designs%20on%20large%20screens%2C%20diverse%20team%2C%20warm%20ambient%20lighting%2C%20clean%20professional%20aesthetic&width=800&height=600&seq=cohost-hic-02&orientation=landscape",
+  "out": "/media/photos/professional-consultancy-team-in-a-31eb.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Professional%20African%20woman%20in%20her%20fifties%20wearing%20a%20dark%20blazer%20with%20warm%20confident%20expression%2C%20headshot%20portrait%20against%20a%20soft%20gradient%20background%20with%20golden%20tones%2C%20editorial%20quality%2C%20professional%20lighting&width=500&height=600&seq=speaker-amina-full-01&orientation=portrait",
+  "out": "/media/photos/professional-african-woman-in-her-39a9.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Professional%20man%20in%20his%20forties%20with%20glasses%20wearing%20a%20navy%20suit%2C%20confident%20headshot%20portrait%20against%20a%20warm%20gradient%20background%2C%20editorial%20photography%20style%2C%20soft%20golden%20lighting&width=500&height=600&seq=speaker-james-full-02&orientation=portrait",
+  "out": "/media/photos/professional-man-in-his-forties-68a0.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Professional%20Latina%20woman%20in%20her%20forties%20wearing%20a%20cream%20blazer%2C%20warm%20headshot%20portrait%20against%20a%20soft%20gradient%20background%20with%20golden%20accents%2C%20editorial%20quality%2C%20professional%20lighting&width=500&height=600&seq=speaker-maria-full-03&orientation=portrait",
+  "out": "/media/photos/professional-latina-woman-in-her-9980.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Professional%20South%20Asian%20man%20in%20his%20fifties%20wearing%20a%20dark%20suit%20with%20a%20warm%20smile%2C%20headshot%20portrait%20against%20a%20soft%20gradient%20background%2C%20editorial%20quality%2C%20professional%20lighting&width=500&height=600&seq=speaker-rajesh-04&orientation=portrait",
+  "out": "/media/photos/professional-south-asian-man-in-9821.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Professional%20Japanese%20woman%20in%20her%20thirties%20wearing%20a%20modern%20black%20jacket%2C%20confident%20headshot%20against%20a%20soft%20gradient%20background%2C%20editorial%20photography%20style%2C%20warm%20lighting&width=500&height=600&seq=speaker-yuki-05&orientation=portrait",
+  "out": "/media/photos/professional-japanese-woman-in-her-dc29.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Professional%20African%20man%20in%20his%20sixties%20wearing%20a%20formal%20dark%20suit%20with%20a%20dignified%20expression%2C%20diplomatic%20headshot%20against%20a%20soft%20gradient%20background%2C%20editorial%20quality&width=500&height=600&seq=speaker-kwame-06&orientation=portrait",
+  "out": "/media/photos/professional-african-man-in-his-b29a.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Professional%20African%20man%20in%20his%20forties%20wearing%20a%20tailored%20gray%20suit%20with%20a%20confident%20expression%2C%20headshot%20portrait%20against%20a%20soft%20gradient%20background%2C%20editorial%20quality%2C%20professional%20lighting&width=500&height=600&seq=speaker-marcus-07&orientation=portrait",
+  "out": "/media/photos/professional-african-man-in-his-51a6.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Professional%20woman%20in%20her%20forties%20with%20warm%20expression%20wearing%20a%20soft%20cream%20blazer%2C%20headshot%20portrait%20against%20a%20warm%20gradient%20background%2C%20editorial%20quality%2C%20professional%20lighting&width=500&height=600&seq=speaker-sophia-08&orientation=portrait",
+  "out": "/media/photos/professional-woman-in-her-forties-5857.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Professional%20Middle%20Eastern%20woman%20in%20her%20thirties%20wearing%20a%20modern%20navy%20blazer%2C%20confident%20headshot%20against%20a%20soft%20gradient%20background%2C%20editorial%20photography%20style%2C%20warm%20lighting&width=500&height=600&seq=speaker-leila-09&orientation=portrait",
+  "out": "/media/photos/professional-middle-eastern-woman-in-803c.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Modern%20corporate%20office%20with%20diverse%20professionals%20including%20wheelchair%20users%20collaborating%20in%20a%20bright%20open%20space%20with%20glass%20walls%20and%20warm%20natural%20lighting%2C%20professional%20atmosphere%2C%20clean%20minimalist%20aesthetic%2C%20inclusive%20workplace%20environment%2C%20cream%20and%20gold%20accents&width=800&height=600&seq=track-corporate-light-01&orientation=landscape",
+  "out": "/media/photos/modern-corporate-office-with-diverse-4982.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Person%20using%20assistive%20technology%20on%20a%20laptop%20with%20braille%20display%20and%20screen%20reader%20software%20in%20a%20bright%20modern%20tech%20workspace%2C%20warm%20natural%20lighting%2C%20professional%20setting%2C%20clean%20composition%2C%20cream%20and%20gold%20accents&width=800&height=600&seq=track-tech-light-02&orientation=landscape",
+  "out": "/media/photos/person-using-assistive-technology-on-57fa.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=International%20conference%20panel%20with%20diverse%20speakers%20discussing%20policy%20documents%20in%20a%20bright%20formal%20setting%20with%20flags%20and%20projection%20screens%2C%20warm%20professional%20lighting%2C%20diplomatic%20atmosphere%2C%20cream%20and%20gold%20accents&width=800&height=600&seq=track-policy-light-03&orientation=landscape",
+  "out": "/media/photos/international-conference-panel-with-diverse-08e2.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=University%20lecture%20hall%20with%20diverse%20students%20including%20those%20using%20mobility%20aids%20and%20assistive%20devices%2C%20bright%20modern%20classroom%2C%20warm%20natural%20light%20streaming%20through%20large%20windows%2C%20accessible%20design%2C%20cream%20and%20gold%20accents&width=800&height=600&seq=track-education-light-04&orientation=landscape",
+  "out": "/media/photos/university-lecture-hall-with-diverse-d084.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Modern%20healthcare%20facility%20with%20accessible%20design%20features%2C%20wide%20corridors%2C%20clear%20signage%2C%20diverse%20medical%20professionals%20consulting%2C%20bright%20airy%20interior%2C%20warm%20natural%20lighting%2C%20cream%20and%20gold%20accents&width=800&height=600&seq=track-health-light-05&orientation=landscape",
+  "out": "/media/photos/modern-healthcare-facility-with-accessible-cee0.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Warm%20golden%20sunset%20light%20streaming%20through%20modern%20conference%20hall%20with%20diverse%20professionals%20including%20wheelchair%20users%20and%20sign%20language%20interpreters%20networking%2C%20cinematic%20atmosphere%2C%20soft%20bokeh%20effect%2C%20warm%20amber%20and%20gold%20tones%2C%20professional%20yet%20inclusive%20environment&width=1920&height=1080&seq=hero-fallback-light-01&orientation=landscape",
+  "out": "/media/photos/warm-golden-sunset-light-streaming-d2b8.webp",
+  "kind": "base"
+ },
+ {
+  "url": "https://readdy.ai/api/search-image?query=Wide%20panoramic%20view%20of%20a%20grand%20modern%20auditorium%20with%20warm%20golden%20stage%20lighting%2C%20empty%20seats%20ready%20for%20a%20conference%2C%20dramatic%20architectural%20design%2C%20professional%20conference%20venue%2C%20warm%20cream%20and%20gold%20tones%2C%20cinematic%20composition%2C%20bright%20airy%20atmosphere&width=1920&height=800&seq=cta-auditorium-light-01&orientation=landscape",
+  "out": "/media/photos/wide-panoramic-view-of-a-7558.webp",
+  "kind": "base"
+ }
+]

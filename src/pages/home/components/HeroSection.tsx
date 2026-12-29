@@ -39,7 +39,6 @@ export default function HeroSection() {
           onClick={handleVideoClick}
           style={{ cursor: 'pointer' }}
         >
-          <source src="https://storage.readdy-site.link/project_files/89d4d3db-0053-49f7-b4ef-6d82630ecc38/9a34beba-0453-4ae6-baef-80260edbfe06_Global-Conference-Master-Prompt.docx" type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-gradient-to-r from-white/92 via-white/80 to-white/50" />
         <div className="absolute inset-0 bg-gradient-to-t from-background-50 via-transparent to-white/20" />
@@ -49,7 +48,7 @@ export default function HeroSection() {
         <div
           className="absolute inset-0 bg-cover bg-center opacity-10"
           style={{
-            backgroundImage: `url('https://readdy.ai/api/search-image?query=Warm%20golden%20sunset%20light%20streaming%20through%20modern%20conference%20hall%20with%20diverse%20professionals%20including%20wheelchair%20users%20and%20sign%20language%20interpreters%20networking%2C%20cinematic%20atmosphere%2C%20soft%20bokeh%20effect%2C%20warm%20amber%20and%20gold%20tones%2C%20professional%20yet%20inclusive%20environment&width=1920&height=1080&seq=hero-fallback-light-01&orientation=landscape')`,
+            backgroundImage: `url('/media/photos/warm-golden-sunset-light-streaming-d2b8.webp')`,
           }}
           role="img"
           aria-label="Diverse professionals collaborating at an inclusive conference"

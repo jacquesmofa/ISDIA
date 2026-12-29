@@ -6,7 +6,7 @@ export default function RegistrationCTA() {
       <div className="absolute inset-0 bg-gradient-to-br from-primary-50 via-background-50 to-accent-50" />
       <div className="absolute inset-0">
         <img
-          src="https://readdy.ai/api/search-image?query=Wide%20panoramic%20view%20of%20a%20grand%20modern%20auditorium%20with%20warm%20golden%20stage%20lighting%2C%20empty%20seats%20ready%20for%20a%20conference%2C%20dramatic%20architectural%20design%2C%20professional%20conference%20venue%2C%20warm%20cream%20and%20gold%20tones%2C%20cinematic%20composition%2C%20bright%20airy%20atmosphere&width=1920&height=800&seq=cta-auditorium-light-01&orientation=landscape"
+          src="/media/photos/wide-panoramic-view-of-a-7558.webp"
           alt="Grand conference auditorium"
           className="w-full h-full object-cover"
           loading="lazy"

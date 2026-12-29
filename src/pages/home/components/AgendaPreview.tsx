@@ -3,11 +3,11 @@ import { Link } from 'react-router-dom';
 import { currentEdition } from '@/mocks/conferenceData';
 
 const trackImages: Record<string, string> = {
-  A: 'https://readdy.ai/api/search-image?query=Modern%20corporate%20office%20with%20diverse%20professionals%20including%20wheelchair%20users%20collaborating%20in%20a%20bright%20open%20space%20with%20glass%20walls%20and%20warm%20natural%20lighting%2C%20professional%20atmosphere%2C%20clean%20minimalist%20aesthetic%2C%20inclusive%20workplace%20environment%2C%20cream%20and%20gold%20accents&width=800&height=600&seq=track-corporate-light-01&orientation=landscape',
-  B: 'https://readdy.ai/api/search-image?query=Person%20using%20assistive%20technology%20on%20a%20laptop%20with%20braille%20display%20and%20screen%20reader%20software%20in%20a%20bright%20modern%20tech%20workspace%2C%20warm%20natural%20lighting%2C%20professional%20setting%2C%20clean%20composition%2C%20cream%20and%20gold%20accents&width=800&height=600&seq=track-tech-light-02&orientation=landscape',
-  C: 'https://readdy.ai/api/search-image?query=International%20conference%20panel%20with%20diverse%20speakers%20discussing%20policy%20documents%20in%20a%20bright%20formal%20setting%20with%20flags%20and%20projection%20screens%2C%20warm%20professional%20lighting%2C%20diplomatic%20atmosphere%2C%20cream%20and%20gold%20accents&width=800&height=600&seq=track-policy-light-03&orientation=landscape',
-  D: 'https://readdy.ai/api/search-image?query=University%20lecture%20hall%20with%20diverse%20students%20including%20those%20using%20mobility%20aids%20and%20assistive%20devices%2C%20bright%20modern%20classroom%2C%20warm%20natural%20light%20streaming%20through%20large%20windows%2C%20accessible%20design%2C%20cream%20and%20gold%20accents&width=800&height=600&seq=track-education-light-04&orientation=landscape',
-  E: 'https://readdy.ai/api/search-image?query=Modern%20healthcare%20facility%20with%20accessible%20design%20features%2C%20wide%20corridors%2C%20clear%20signage%2C%20diverse%20medical%20professionals%20consulting%2C%20bright%20airy%20interior%2C%20warm%20natural%20lighting%2C%20cream%20and%20gold%20accents&width=800&height=600&seq=track-health-light-05&orientation=landscape',
+  A: '/media/photos/modern-corporate-office-with-diverse-4982.webp',
+  B: '/media/photos/person-using-assistive-technology-on-57fa.webp',
+  C: '/media/photos/international-conference-panel-with-diverse-08e2.webp',
+  D: '/media/photos/university-lecture-hall-with-diverse-d084.webp',
+  E: '/media/photos/modern-healthcare-facility-with-accessible-cee0.webp',
 };
 
 export default function AgendaPreview() {

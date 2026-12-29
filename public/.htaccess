@@ -8,5 +8,9 @@
 </IfModule>
 
 <IfModule mod_headers.c>
+  # Pictures and films are kept by the browser for a month, so the next pages open faster
+  <FilesMatch "\.(webp|avif|jpe?g|png|svg|ico|mp4)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
   Header set Cache-Control "no-cache, no-store, must-revalidate" env=NO_CACHE
 </IfModule>
